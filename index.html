@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>E-Commerce Website</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="site-header">
+        <nav class="nav container">
+            <div class="logo">ABZN</div>
+
+            <div class="search-wrap">
+                <input id="search" type="search" placeholder="Search products..." />
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="cart.html">Cart</a></li>
+            </ul>
+
+            <button id="cart-btn" class="cart-btn" aria-label="Open cart">
+                🛒 <span id="cart-count" class="cart-count">0</span>
+            </button>
+
+            <button id="menu-toggle" class="menu-toggle" aria-label="Toggle menu">☰</button>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero container">
+            <div class="hero-content">
+                <h1>Welcome to Our Store</h1>
+                <p>Quality products, great prices. Shop the latest arrivals now.</p>
+                <a href="#products" class="btn-primary">Browse Products</a>
+            </div>
+            <div class="hero-image" aria-hidden="true"></div>
+        </section>
+
+        <section id="products" class="container product-grid" aria-live="polite">
+            <!-- Products will be injected here by script.js -->
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; 2025 My Store. All rights reserved. @adityabhagat.in</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
